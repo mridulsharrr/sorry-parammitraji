@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry :(</title>
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #fce4ec; /* Light pink background */
+            color: #880e4f;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            animation: bounce 2s infinite;
+        }
+
+        img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border: 5px solid #f8bbd0;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        /* Updated Button Styles */
+        .btn {
+            background-color: #e91e63;
+            color: white;
+            padding: 15px 30px;
+            border: none; /* Removed link underline/border */
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer; /* Makes it look clickable */
+            transition: transform 0.2s, background-color 0.3s;
+            display: inline-block;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background-color: #c2185b;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-20px);}
+            60% {transform: translateY(-10px);}
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>I'm Sorry 💔</h1>
+        
+        <img src="image.png" alt="Us being besties">
+        
+        <p>
+            <strong>To my best friend,</strong><br><br>
+            I messed up. I know "sorry" doesn't fix it instantly, 
+            but I wanted to make this to show you that I'm trying. 
+            Life is boring without you.
+        </p>
+
+        <button class="btn" onclick="forgiveMe()">
+            Click to Forgive Me
+        </button>
+    </div>
+
+    <script>
+        function forgiveMe() {
+            // This creates the browser pop-up
+            alert("Okay! ❤️");
+
+            // OPTIONAL: This changes the button after they click OK
+            const button = document.querySelector('.btn');
+            button.innerText = "YAY! Besties Again!";
+            button.style.backgroundColor = "#4CAF50"; // Turns the button Green
+        }
+    </script>
+
+</body>
+</html>
